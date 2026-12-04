@@ -2,7 +2,7 @@
 
 **Engenheiro de Software Full Stack** em Manaus, com mais de 7 anos construindo produtos web, mobile e desktop. Hoje trabalho com **IA aplicada a produto** no [Clickmax](https://clickmax.io/): agentes que criam páginas, montam automações e executam ações na plataforma por meio de tools MCP.
 
-🌐 **Portfólio:** [larbac.me](https://larbac.me) · 📄 **Currículo:** [português](https://larbac.me/curriculo) · [English](https://larbac.me/curriculum) · ✉️ [joao@larbac.me](mailto:joao@larbac.me) · 💼 [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-cabral-6296a8174/)
+🌐 **Portfólio:** [larbac.me](https://larbac.me) · 📄 **Currículo:** [português](https://larbac.me/curriculo) · [English](https://larbac.me/curriculum) · ✉️ [joao@larbac.me](mailto:joao@larbac.me) · 💼 [LinkedIn](https://www.linkedin.com/in/juao-cabral/)
 
 ### O que tenho feito
 
